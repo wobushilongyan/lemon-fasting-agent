@@ -1,0 +1,43 @@
+{
+  "note": "食谱库种子数据。kcal 为『标准分量』的权威热量值，计划里的热量一律由该值 × portion_ratio 计算，不采信模型给出的数字。tags 用于过敏原/忌口/素食硬过滤：肉=禽畜肉，海鲜=水产，内脏=内脏类。",
+  "recipes": [
+    {"id": 1, "name": "无糖豆浆 + 水煮蛋", "meal_type": 1, "kcal": 310, "portion": "豆浆 300ml、鸡蛋 2 个", "tags": ["蛋", "大豆"]},
+    {"id": 2, "name": "燕麦粥配蓝莓", "meal_type": 1, "kcal": 280, "portion": "燕麦 50g、蓝莓 80g", "tags": ["麸质"]},
+    {"id": 3, "name": "全麦鸡胸三明治", "meal_type": 1, "kcal": 380, "portion": "全麦面包 2 片、鸡胸肉 80g", "tags": ["麸质", "肉"]},
+    {"id": 4, "name": "皮蛋瘦肉粥", "meal_type": 1, "kcal": 320, "portion": "白粥 350g、皮蛋 1 个、瘦肉 50g", "tags": ["蛋", "肉"]},
+    {"id": 5, "name": "蔬菜鸡蛋卷", "meal_type": 1, "kcal": 340, "portion": "鸡蛋 2 个、卷饼 1 张、蔬菜 100g", "tags": ["蛋", "麸质"]},
+    {"id": 6, "name": "紫薯配无糖酸奶", "meal_type": 1, "kcal": 300, "portion": "紫薯 150g、无糖酸奶 200g", "tags": ["乳制品"]},
+    {"id": 7, "name": "花生酱全麦吐司", "meal_type": 1, "kcal": 360, "portion": "全麦吐司 2 片、花生酱 20g", "tags": ["花生", "麸质"]},
+    {"id": 8, "name": "虾仁蔬菜蒸蛋", "meal_type": 1, "kcal": 290, "portion": "虾仁 60g、鸡蛋 2 个、蔬菜 80g", "tags": ["海鲜", "蛋"]},
+    {"id": 9, "name": "杂粮粥配凉拌豆腐", "meal_type": 1, "kcal": 310, "portion": "杂粮粥 300g、豆腐 100g", "tags": ["大豆"]},
+    {"id": 10, "name": "香蕉牛奶燕麦杯", "meal_type": 1, "kcal": 330, "portion": "香蕉 1 根、牛奶 250ml、燕麦 40g", "tags": ["乳制品", "麸质"]},
+    {"id": 11, "name": "牛油果鸡蛋三明治", "meal_type": 1, "kcal": 400, "portion": "全麦面包 2 片、牛油果 半个、鸡蛋 1 个", "tags": ["蛋", "麸质"]},
+    {"id": 12, "name": "小米粥配水煮蛋与青菜", "meal_type": 1, "kcal": 300, "portion": "小米粥 300g、鸡蛋 1 个、青菜 100g", "tags": ["蛋"]},
+
+    {"id": 21, "name": "杂粮饭配清炒时蔬", "meal_type": 2, "kcal": 430, "portion": "杂粮饭 150g、时蔬 200g", "tags": []},
+    {"id": 22, "name": "香煎鸡胸配西兰花", "meal_type": 2, "kcal": 420, "portion": "鸡胸肉 120g、西兰花 150g、杂粮饭 100g", "tags": ["肉"]},
+    {"id": 23, "name": "三文鱼藜麦碗", "meal_type": 2, "kcal": 480, "portion": "三文鱼 100g、藜麦 120g、蔬菜 100g", "tags": ["海鲜"]},
+    {"id": 24, "name": "番茄牛腩杂粮饭", "meal_type": 2, "kcal": 520, "portion": "牛腩 100g、杂粮饭 150g、番茄 150g", "tags": ["肉"]},
+    {"id": 25, "name": "麻婆豆腐盖饭", "meal_type": 2, "kcal": 460, "portion": "豆腐 200g、米饭 150g、肉末 30g", "tags": ["大豆", "辣", "肉"]},
+    {"id": 26, "name": "卤鸡腿蔬菜饭", "meal_type": 2, "kcal": 500, "portion": "鸡腿 1 只、米饭 150g、蔬菜 150g", "tags": ["肉"]},
+    {"id": 27, "name": "虾仁滑蛋饭", "meal_type": 2, "kcal": 450, "portion": "虾仁 100g、鸡蛋 2 个、米饭 150g", "tags": ["海鲜", "蛋"]},
+    {"id": 28, "name": "宫保鸡丁饭", "meal_type": 2, "kcal": 490, "portion": "鸡丁 120g、花生 15g、米饭 150g", "tags": ["花生", "辣", "肉"]},
+    {"id": 29, "name": "香菇青菜面", "meal_type": 2, "kcal": 400, "portion": "面条 150g、香菇 80g、青菜 150g", "tags": ["麸质"]},
+    {"id": 30, "name": "牛肉菌菇荞麦面", "meal_type": 2, "kcal": 470, "portion": "荞麦面 150g、牛肉 100g、菌菇 100g", "tags": ["麸质", "肉"]},
+    {"id": 31, "name": "豆腐蔬菜煲配糙米饭", "meal_type": 2, "kcal": 410, "portion": "豆腐 150g、时蔬 200g、糙米饭 120g", "tags": ["大豆"]},
+    {"id": 32, "name": "鸡丝凉拌荞麦面", "meal_type": 2, "kcal": 430, "portion": "荞麦面 150g、鸡丝 100g、黄瓜 100g", "tags": ["麸质", "肉"]},
+
+    {"id": 41, "name": "清蒸鳕鱼配时蔬", "meal_type": 3, "kcal": 380, "portion": "鳕鱼 150g、时蔬 200g", "tags": ["海鲜"]},
+    {"id": 42, "name": "鸡胸肉蔬菜沙拉", "meal_type": 3, "kcal": 350, "portion": "鸡胸肉 120g、生菜 150g、番茄 100g", "tags": ["肉"]},
+    {"id": 43, "name": "番茄豆腐汤配杂粮饭", "meal_type": 3, "kcal": 360, "portion": "豆腐 150g、番茄 150g、杂粮饭 100g", "tags": ["大豆"]},
+    {"id": 44, "name": "白灼虾配青菜", "meal_type": 3, "kcal": 340, "portion": "虾 150g、青菜 200g", "tags": ["海鲜"]},
+    {"id": 45, "name": "香菇鸡肉粥", "meal_type": 3, "kcal": 330, "portion": "鸡胸肉 80g、香菇 50g、米粥 350g", "tags": ["肉"]},
+    {"id": 46, "name": "炒时蔬配卤蛋紫米饭", "meal_type": 3, "kcal": 390, "portion": "时蔬 200g、卤蛋 1 个、紫米饭 120g", "tags": ["蛋"]},
+    {"id": 47, "name": "牛肉蔬菜卷", "meal_type": 3, "kcal": 400, "portion": "牛肉 100g、卷饼 1 张、蔬菜 150g", "tags": ["麸质", "肉"]},
+    {"id": 48, "name": "猪肝炒菠菜", "meal_type": 3, "kcal": 370, "portion": "猪肝 80g、菠菜 200g", "tags": ["内脏", "肉"]},
+    {"id": 49, "name": "少油麻辣香锅", "meal_type": 3, "kcal": 450, "portion": "混合蔬菜 250g、鸡肉 80g、豆制品 80g", "tags": ["辣", "大豆", "肉"]},
+    {"id": 50, "name": "冬瓜排骨汤配米饭", "meal_type": 3, "kcal": 380, "portion": "排骨 100g、冬瓜 200g、米饭 120g", "tags": ["肉"]},
+    {"id": 51, "name": "鸡蛋蔬菜炒饭", "meal_type": 3, "kcal": 390, "portion": "鸡蛋 2 个、米饭 150g、蔬菜 100g", "tags": ["蛋"]},
+    {"id": 52, "name": "花生碎凉拌鸡丝", "meal_type": 3, "kcal": 360, "portion": "鸡胸肉 120g、黄瓜 150g、花生碎 10g", "tags": ["花生", "肉"]}
+  ]
+}

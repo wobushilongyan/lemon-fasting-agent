@@ -1,0 +1,14 @@
+# 与简历技术栈对齐：FastAPI + Pydantic + LangGraph + LangChain Core
+fastapi==0.128.0
+uvicorn==0.41.0
+pydantic==2.12.4
+pydantic-settings==2.13.0
+httpx==0.28.1
+python-dotenv==1.2.1
+langgraph==1.0.3
+langchain-core==1.0.4
+pymysql==1.2.4
+numpy==2.5.5
+
+# 仅测试用
+pytest==9.0.1

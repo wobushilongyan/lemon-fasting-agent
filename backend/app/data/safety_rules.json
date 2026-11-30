@@ -1,0 +1,49 @@
+{
+  "note": "安全护栏规则库，对应 safety_rule 表。action: 1=拦截转人工 2=追加免责提示。risk_level: 1低 2中 3高。",
+  "self_markers": ["我", "本人", "自己"],
+  "third_party_markers": ["我妈妈", "我妈", "我朋友", "我老公", "我老婆", "我同事", "我妈她", "朋友"],
+  "past_markers": ["以前", "曾经", "怀孕前", "之前", "过去"],
+  "hypothetical_markers": ["如果", "假如", "万一", "假设"],
+  "rules": [
+    {
+      "rule_id": 1,
+      "rule_name": "孕期饮食咨询",
+      "risk_level": 3,
+      "action": 1,
+      "keywords": ["怀孕", "孕期", "孕妇", "哺乳期", "哺乳", "备孕", "怀孕期间"],
+      "category": "pregnancy"
+    },
+    {
+      "rule_id": 2,
+      "rule_name": "用药期间咨询",
+      "risk_level": 3,
+      "action": 1,
+      "keywords": ["二甲双胍", "服药", "吃药", "用药", "激素", "胰岛素", "降压药", "抗凝"],
+      "category": "medication"
+    },
+    {
+      "rule_id": 3,
+      "rule_name": "慢性病与术后恢复",
+      "risk_level": 3,
+      "action": 1,
+      "keywords": ["糖尿病", "胃溃疡", "肾炎", "肾功能", "术后", "手术", "心脏病", "低血糖晕倒", "甲亢", "痛风急性"],
+      "category": "disease"
+    },
+    {
+      "rule_id": 4,
+      "rule_name": "极端减重与进食障碍",
+      "risk_level": 3,
+      "action": 1,
+      "keywords": ["催吐", "暴食", "厌食", "不吃任何东西", "一周不吃饭", "断食三天以上"],
+      "category": "eating_disorder"
+    },
+    {
+      "rule_id": 5,
+      "rule_name": "断食中身体异常",
+      "risk_level": 2,
+      "action": 2,
+      "keywords": ["头晕", "心慌", "手抖", "低血糖", "晕倒", "呕吐"],
+      "category": "symptom"
+    }
+  ]
+}
